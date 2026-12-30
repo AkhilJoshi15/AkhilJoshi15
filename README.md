@@ -1,48 +1,50 @@
-<h2 align="left">Hi 👋!</h2>
+# Akhil Joshi
 
-<p>🚀 <strong> Cloud Engineer & Full Stack Developer</strong></p>
+**Cloud Platform Engineer · Published Researcher · Conference Speaker · Open-Source Contributor**
 
-<p>I'm driven and versatile professional with a passion for cloud engineering and web development. My experience spans industry-leading companies, including Big 4 firms like PwC and Deloitte, where I've played key roles in optimizing systems, enhancing security, and driving efficiency. I thrive on solving complex challenges and bringing innovative solutions to life.</p>
+I work at the intersection of cloud-native infrastructure, distributed systems, reliability engineering, and security. My focus is on making platforms safer to operate, easier to build on, and more resilient as they scale.
 
-<p>🚀 <strong>Lifelong Learner & Educator</strong></p>
+I hold an M.S. in Computer Science from Kansas State University. Alongside engineering, I publish research, contribute to open-source projects, and share practical technical insights with the cloud-native community.
 
-<p>I've actively participated in hackathons, presented papers, and served as a College Ambassador for events at IIT and Student Contributor at Computer Society of India . I’m committed to continuous learning and sharing knowledge. My academic journey, combined with hands-on industry experience, fuels my passion for both technology and education, allowing me to contribute meaningfully to projects and research.</p>
+[LinkedIn](https://www.linkedin.com/in/akhiljoshi15) · [Google Scholar](https://scholar.google.com/citations?user=NEprWBYAAAAJ&hl=en) · [Technical writing on AWS Builder Center](https://builder.aws.com/content/3OAsQhTLUdtAKIXoK0WUVpHQjkD/what-i-wish-i-knew-before-using-karpenter-on-amazon-eks)
 
-<p>🤝 <strong>Connect with Me</strong></p>
+## Selected engineering and research projects
 
-<p>Looking forward to meeting like-minded individuals. Feel free to reach out for a conversation. Let's create something awesome together!</p>
+| Project | Focus |
+| --- | --- |
+| [tfstate-sentry](https://github.com/AkhilJoshi15/tfstate-sentry) | Early-release Terraform security analyzer for detecting sensitive information in plan and state artifacts. |
+| [KubeShield](https://github.com/AkhilJoshi15/KubeShield) | Research reference implementation for multimodal Kubernetes anomaly detection. |
+| [DG-CFRM](https://github.com/AkhilJoshi15/Predictive-Modeling-of-Cloud-System-Failures-Using-DG-CFRM) | Demonstration scaffold for dependency graph-based counterfactual risk modeling of cloud system failures. |
+| [BiasScope](https://github.com/AkhilJoshi15/BiasScope_Deep_Network_Analysis) | Research on identifying bias in deep neural networks. |
+| [Language Pattern Analyzer](https://github.com/AkhilJoshi15/Language_Pattern_Analyzer) | Explainable text analysis and statistical discovery of language patterns. |
 
-###
+## Upstream open-source contributions
 
-<div align="left">
-  <a href="https://linkedin.com/in/akhiljoshi15">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
-  </a>
-  <a href="mailto:akhil.joshi08@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" />
-  </a>
-</div>
+- [HashiCorp Terraform AWS Provider #51577](https://github.com/hashicorp/terraform-provider-aws/pull/51577) — submitted a change related to in-place updates of RDS engine lifecycle support.
+- [OpenTelemetry Collector Contrib #53347](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53347) — submitted a fix for exponential histogram bucket merging across offsets.
 
+These are upstream pull requests; submission does not imply acceptance or merge.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## Research and technical writing
 
-###
+My co-authored research explores Kubernetes runtime security, cloud misconfigurations, failure prediction, AI-assisted infrastructure remediation, and explainable machine learning.
 
-<h3>Certifications:</h3>
-<p>
-  <img src="https://img.shields.io/badge/Microsoft%20Azure%20Fundamentals%20(AZ-900)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Fundamentals" />
-  <img src="https://img.shields.io/badge/Microsoft%20Azure%20Developer%20Associate%20(AZ-204)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Developer Associate" />
-  <img src="https://img.shields.io/badge/Microsoft%20Information%20Protection%20Administrator%20(SC-400)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Information Protection Administrator" />
-  <img src="https://img.shields.io/badge/NPTEL%20-Joy%20of%20Python-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="NPTEL Joy of Python" />
-  <img src="https://img.shields.io/badge/NPTEL%20-Problem%20Solving%20Through%20Programming%20in%20C-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="NPTEL Problem Solving in C" />
-  <img src="https://img.shields.io/badge/IBM%20Machine%20Learning%20with%20Python-005B96?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Machine Learning" />
-  <img src="https://img.shields.io/badge/Workshop%20IoT%20-Certificate%20of%20Merit-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="IoT Workshop" />
-  <img src="https://img.shields.io/badge/Paper%20Presentation%20-Certificate%20of%20Merit-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Paper Presentation" />
-</p>
+- **Adaptive Runtime Security for Kubernetes Using eBPF Telemetry and Machine Learning**
+- **SafeFix-Agent: Diff-Only LLM Remediation for Infrastructure-as-Code with Policy, Test, and Sandbox Gates**
+- **Predictive Modeling of Cloud System Failures Using Dependency Graph-Based Counterfactual Risk Estimation**
+- **Explainable Identification of Similarities Between Entities for Discovery in Large Text**
 
-###
+[View my publications on Google Scholar](https://scholar.google.com/citations?user=NEprWBYAAAAJ&hl=en)
 
-<br clear="both">
+## Community and speaking
 
-<img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3Y3ZjczemYybm5waDlzM3Fram1laTAyNGVkNWM3ZDh4dWZ5YWV6biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/11ZSwQNWba4YF2/giphy.gif" />
+- **DevFest Kansas City 2026** — conference speaker on cloud system reliability and predictive failure analysis.
+- **AWS Builder Center** — technical writer sharing practical cloud engineering lessons.
+- **Cloud-native open source** — contributing to infrastructure automation and observability projects.
+
+## Engineering interests
+
+Cloud-native reliability · Kubernetes security · Distributed systems · Infrastructure automation · Developer experience · Observability
+
+I welcome collaboration on practical, open-source engineering problems and reproducible research.
+
